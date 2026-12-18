@@ -60,7 +60,7 @@ lazy val diesel = crossProject(JVMPlatform, JSPlatform)
       "-Wunused:imports"
     ),
     libraryDependencies ++= Seq(
-      "org.scalameta" %% "munit" % "1.3.6" % Test
+      "org.scalameta" %% "munit" % "1.3.7" % Test
     ),
     Test / fork        := false,
     Test / logBuffered := false
